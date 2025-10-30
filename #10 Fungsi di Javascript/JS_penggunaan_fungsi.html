@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Penggunaan Fungsi dalam Javascript</title>
+</head>
+<body>
+     <script>
+        // contoh membuat fungsi dengan berbagai cara
+        // fungsi dengan cara biasa
+        // fungsi ini didefinisikan dengan kata kunci 'function' diikuti nama fungsi dan tanda kurung
+       function namaFungsi1(){
+    console.log("Ini contoh membuat fungsi dengan cara biasa!"); 
+}
+
+// fungsi dengan ekspresi
+// fungsi ini disimpan dalam sebuah variabel
+var namaFungsi2 = function(){
+    console.log("Ini contoh membuat fungsi dengan ekspresi!");
+}
+
+// fungsi dengan tanda panah
+// berbeda dengan fungsi biasa, fungsi tanda panah tidak memiliki 'this' sendiri
+var namaFungsi3 = () => {
+    console.log("Ini contoh membuat fungsi dengan tanda panah!");
+}
+
+// fungsi dengan konstruktor
+//untuk membuat fungsi dengan konstruktor, kita menggunakan kata kunci 'new Function'
+var namaFungsi4 = new Function('console.log("Ini contoh membuat fungsi dengan kostruktor!");');
+
+namaFungsi1();
+namaFungsi2();
+namaFungsi3();
+namaFungsi4();
+    </script>
+</body>
+</html>
