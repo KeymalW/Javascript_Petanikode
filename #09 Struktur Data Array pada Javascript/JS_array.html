@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mengambil data dari array</title>
+</head>
+<body>
+    <script>
+        // membuat array
+        var produk = ["Senter", "Radio", "Antena", "Obeng", "Kunci Inggris", "Palu"];
+
+        // mengambil data array
+        document.write(produk[3]);
+
+        document.write("<h3>Daftar Produk:</h3>");
+        document.write("<ol>");
+        // menggunakan perulangan untuk mencetak semua isi array
+        for(let i = 0; i < produk.length; i++){
+            document.write(`<li>${ produk[i] }</li>`);
+        }
+        document.write("</ol>");
+
+        // produk[4] = "TV"; // menambah data array
+        // menambahkan tv ke dalam array products
+        produk.push("Televisi");
+        document.write("<h3>Setelah ditambah:</h3>");
+        // menampilkan isi array
+        document.write(produk);
+
+
+        delete produk[2]; // menghapus data array
+        produk.shift(); // menghapus data array index pertama
+        produk.pop(); // menghapus data array index terakhir
+        produk.splice(3, 1); // menghapus data array index tertentu // 3 adalah index, 1 adalah jumlah data yang dihapus
+        document.write("<h3>Setelah dihapus:</h3>");
+        document.write(produk);
+
+
+
+        var produk = ["Senter", "Radio", "Antena", "Obeng", "Kunci Inggris", "Palu"];
+        produk[1] = "Tape Recorder"; // mengubah data array
+        document.write("<h3>Setelah diubah:</h3>");
+        document.write(produk);
+    </script>
+</body>
+</html>
