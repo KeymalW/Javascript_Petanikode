@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dialog Confirm</title>
+    </head>
+    <body>
+    <script>
+        var yakin = confirm("Apakah kamu yakin akan mengunjungi situs ini?");
+
+        if (yakin) {
+            window.location = "http://smkn2sbg.net/login?dst=http%3A%2F%2Fwww.msftconnecttest.com%2Fredirect";
+        } else {
+            document.write("Baiklah, tetap di sini saja ya :)");
+        }
+    </script>
+    
+    <br>
+    <!-- Membuat tombol yang ketika diklik akan memunculkan dialog confirm -->
+    <button onClick="var yakin = confirm('Apakah kamu yakin akan mengunjungi situs ini?'); if (yakin) { window.location = 'http://smkn2sbg.net/login?dst=http%3A%2F%2Fwww.msftconnecttest.com%2Fredirect'; } else { document.write('Baiklah, tetap di sini saja ya :)'); }">Klik Saya</button>
+    </body>
+</html>
