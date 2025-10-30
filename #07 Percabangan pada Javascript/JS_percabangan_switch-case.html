@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Percabangan switch/case</title>
+</head>
+<body>
+    <button onclick="hadiah()">Muat halaman</button>
+    <script>
+        function hadiah() {
+        var jawab = prompt("Kamu beruntung! Silakan pilih hadiahmu dengan memasukkan angka 1 sampai 5");
+        var item = "";
+        
+        switch(jawab){
+            case "1":
+                item = "Andra";
+                break;
+            case "2":
+                item = "Alif";
+                break;
+            case "3":
+                item = "Rizky";
+                break;
+            case "4":
+                item = "Dika";
+                break;
+            case "5":
+                item = "Galang";
+                break;
+            default:
+                document.write("<p>Opps! Coba Lagi!</p>");
+        }
+
+        if(item === ""){
+            document.write("<p>Kamu gagal mendapat hadiah</p>");
+        } else {
+            document.write("<h2>Selamat kamu mendapatkan " + item + "</h2>");
+        }
+    }
+    </script>
+</body>
+</html>
