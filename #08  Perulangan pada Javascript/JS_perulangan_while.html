@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Penggunaan Perulangan dalam Javascript</title>
+</head>
+<body>
+    <button onclick="perulangan()">Klik disini!</button>
+     <script>
+        function perulangan() {
+            // mengulangi konfirmasi selama user menekan OK
+    var ulangi = confirm("Mau ngulang lagi gak?");
+    var counter = 0;
+
+    // selama ulangi bernilai true, jalankan blok kode di dalam while
+    while(ulangi){
+    counter++;
+    ulangi = confirm("Mau ngulang lagi gak?");
+    }
+
+    document.write("Udah ngulang sebanyak "+ counter +" kali");
+}
+    </script>
+</body>
+</html>
