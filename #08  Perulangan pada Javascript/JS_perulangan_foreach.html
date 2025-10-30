@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Penggunaan Perulangan dalam Javascript</title>
+</head>
+<body>
+     <script>
+        document.write("<h3>Menggunakan for dengan operator in</h3>");
+        var bahasa = ["Indonesia", "Inggris", "Jepang", "Jerman", "Rusia"];
+        
+        for(i in bahasa){
+        document.write(i+". "+ bahasa[i] + "<br/>");
+        }
+
+
+        document.write("<h3>Menggunakan method forEach()</h3>");
+        // kita punya array seperti berikut
+    var hari = ["Senin", "Selasa", "Rabu", "Kamis", "Jum'at", "Sabtu", "Minggu"];
+
+        // Kemudian kita tampilkan semua hari
+        // dengan menggunakan method foreach
+    hari.forEach(function(hari){
+    document.write("<p>" + hari + "</p>");
+    });
+    </script>
+</body>
+</html>
