@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Method Array dalam Javascript</title>
+</head>
+<body>
+     <script>
+       const angka = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+    // Kita ambil data yang hanya habis dibagi dua saja
+    const filteredArray = angka.filter((item) => {return item % 2 === 0});
+
+    console.log(filteredArray) // -> [2, 4, 6, 8]
+
+
+    var buah = ["Apel", "Melon", "Semangka", "Pisang"];
+
+    // apakah kacang sudah ada di dalam array tanaman?
+    var adaPisang = buah.includes("Pisang");
+
+    console.log(adaPisang); // -> true
+
+    // apakah bayam ada?
+    var adaDurian = buah.includes("durian");
+
+    console.log(adaDurian); // -> false
+
+
+    var alfabet = ['a','f','z','e','r','g'];
+    var number = [3,1,2,6,8,5];
+
+    console.log(alfabet.sort()); //->  ["a", "e", "f", "g", "r", "z"]
+    console.log(number.sort()); // -> [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    </script>
+</body>
+</html>
