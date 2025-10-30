@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Percabangan Nested</title>
+</head>
+<body>
+    <button onclick="login()">Klik disini!</button>
+    <script>
+        function login() {
+        var username = prompt("Username:");
+        var password = prompt("Password:");
+
+        if(username == "keymal"){
+            if(password == "wijaya"){
+                document.write("<h2>Selamat datang Coyy!!</h2>");
+            } else {
+                document.write("<p>Password salah, coba lagi coy!</p>");
+            }
+        } else {
+            document.write("<p>Anda tidak diajak!</p>");
+        }
+    }
+    </script>
+</body>
+</html>
