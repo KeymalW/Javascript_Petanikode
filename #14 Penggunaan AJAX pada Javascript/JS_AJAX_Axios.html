@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial AJAX dengan AXIOS</title>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h1>Tutorial AJAX dengan AXIOS</h1>
+    <button id="btn-load" onclick="loadContent()">Load Profil GitHub</button>
+    <div id="result"></div>
+
+    <script>
+        function loadContent() {
+            const btn = document.getElementById("btn-load");
+            btn.innerHTML = "Loading...";
+            btn.disabled = true;
+
+            axios.get('https://api.github.com/users/KeymalW')
+                .then(function (response) {
+                    const data = response.data;
+                    const template = `
+                        <img src="${data.avatar_url}" width="120" style="border-radius:50%; border:2px solid #0078ff;"><br>
+                        <h2>${data.name || data.login}</h2>
+                        <p>${data.bio || "Belum ada bio."}</p>
+                        <p>📍 ${data.location || "Lokasi tidak tersedia"}</p>
+                        <p>👥 ${data.followers} followers | 📦 ${data.public_repos} repositori</p>
+                        <a href="${data.html_url}" target="_blank">Kunjungi Profil</a>
+                    `;
+                    document.getElementById("result").innerHTML = template;
+                })
+                .catch(function (error) {
+                    console.log(error);
+                    document.getElementById("result").innerHTML = "<p style='color:red;'>Gagal mengambil data.</p>";
+                })
+                .then(function () {
+                    btn.innerHTML = "Done";
+                    btn.disabled = false;
+                });
+        }
+    </script>
+</body>
+</html>
