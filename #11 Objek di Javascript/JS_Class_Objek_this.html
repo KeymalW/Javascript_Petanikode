@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Belajar Objek Javascript</title>
+
+    <script>
+        function Orang(namaDepan, namaBelakang) {
+            // properti
+            this.namaDepan = namaDepan;
+            this.namaBelakang = namaBelakang;
+
+            // method
+            this.namaLengkap = function(){
+                return `${this.namaDepan} ${this.namaBelakang}`;
+            }
+            this.tampilkan = function(){
+                document.write(this.namaLengkap());
+            }
+        }
+
+        var orang1 = new Orang("Keymal", "Wijaya");
+        var orang2 = new Orang("RPL", "STEMPERT");
+
+        orang1.tampilkan();
+        document.write("<br>");
+        orang2.tampilkan();
+    </script>
+</head>
+<body>
