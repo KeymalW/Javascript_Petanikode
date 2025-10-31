@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Penggunaan Fungsi dalam Javascript</title>
+</head>
+<body>
+     <script>
+      var car = {
+    // properti
+    type: "Subaru", 
+    model: "WRX", 
+    color: "Blue",
+
+    // method
+    start: function(){
+        console.log("Mobil dinyalakan");
+    },
+    drive: function(){
+        console.log("Mobil berjalan");
+    },
+    brake: function(){
+        console.log("Rem ditekan");
+    },
+    stop: function(){
+        console.log("Mobil dimatikan");
+    }
+    
+};
+
+// memanggil method pada objek
+car.start();
+car.drive();
+car.brake();
+car.stop();
+    </script>
+</body>
+</html>
